@@ -1,0 +1,38 @@
+# Local Terraform directories and caches
+**/.terraform/*
+
+# State files (contain sensitive values)
+*.tfstate
+*.tfstate.*
+
+# Saved plan files (may contain sensitive values)
+tfplan
+*.tfplan
+
+# Variable files (commit *.tfvars.example instead)
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+
+# Crash logs and overrides
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# CLI configuration files
+.terraformrc
+terraform.rc
+
+# Local environment / secret files
+.env
+*.pem
+*.key
+*.pfx
+kubeconfig*
+
+# OS and editor metadata
+.DS_Store
+Thumbs.db
